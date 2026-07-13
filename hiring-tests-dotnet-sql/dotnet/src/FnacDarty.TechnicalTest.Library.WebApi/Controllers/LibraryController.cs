@@ -36,6 +36,11 @@ namespace FnacDarty.TechnicalTest.Library.Controllers
             return Ok();
         }
 
+        /// <summary>
+        /// Endpoint to borrow books for a customer. Validates the request, checks customer existence, and processes borrowing.
+        /// </summary>
+        /// <param name="request"></param>
+        /// <returns></returns>
         [HttpPost("borrow")]
         public IActionResult BorrowBooks([FromBody] BorrowRequest request)
         {
